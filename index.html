@@ -24,6 +24,15 @@
       });
       return false;
     }
+
+    function trackWhatsAppClick() {
+      if (typeof gtag === 'function') {
+        gtag('event', 'whatsapp_click', {
+          'event_category': 'engagement',
+          'event_label': '96560090158'
+        });
+      }
+    }
   </script>
 
   <meta charset="UTF-8" />
@@ -34,6 +43,8 @@
       --primary: #14532d;
       --primary-hover: #166534;
       --accent: #eab308;
+      --whatsapp: #25d366;
+      --whatsapp-hover: #1ebe5d;
       --bg: #f8fafc;
       --text: #0f172a;
       --muted: #475569;
@@ -87,7 +98,10 @@
       flex-wrap: wrap;
     }
     .btn {
-      display: inline-block;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.45rem;
       padding: 0.85rem 1.5rem;
       border-radius: 8px;
       font-weight: 700;
@@ -102,10 +116,13 @@
       background: var(--accent);
       color: #0f172a;
     }
-    .btn-secondary {
-      background: rgba(255, 255, 255, 0.14);
+    .btn-whatsapp {
+      background: var(--whatsapp);
       color: #ffffff;
-      border: 1px solid rgba(255, 255, 255, 0.35);
+      box-shadow: 0 4px 12px rgba(37, 211, 102, 0.28);
+    }
+    .btn-whatsapp:hover {
+      background: var(--whatsapp-hover);
     }
     main {
       max-width: 960px;
@@ -187,7 +204,17 @@
     <p>Professional dismantling, safe packing, transport, and installation by Golden Fingers (الأنامل الذهبية) with Abu Ali (أبو علي).</p>
     <div class="cta-group">
       <a class="btn btn-primary" href="tel:+96560090158" onclick="return gtag_report_conversion('tel:+96560090158');">Call Now: 60090158</a>
-      <a class="btn btn-secondary" href="https://wa.me/96560090158" target="_blank" rel="noopener">Message on WhatsApp</a>
+      <a
+        class="btn btn-whatsapp"
+        href="https://wa.me/96560090158?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%20%D9%86%D9%82%D9%84%20%D8%A7%D9%84%D8%B9%D9%81%D8%B4%20%D9%88%D8%A7%D9%84%D9%81%D9%83%20%D9%88%D8%A7%D9%84%D8%AA%D8%B1%D9%83%D9%8A%D8%A8%20%D9%85%D8%B9%20%D8%A7%D9%84%D8%A3%D9%86%D8%A7%D9%85%D9%84%20%D8%A7%D9%84%D8%B0%D9%87%D8%A8%D9%8A%D8%A9."
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Message Golden Fingers on WhatsApp"
+        onclick="trackWhatsAppClick();"
+      >
+        <span aria-hidden="true">💬</span>
+        <span>Message on WhatsApp</span>
+      </a>
     </div>
   </header>
 
@@ -254,7 +281,17 @@
       <p>Contact Golden Fingers (الأنامل الذهبية) — Abu Ali (أبو علي) for a quick quote and same-day availability.</p>
       <div class="cta-group">
         <a class="btn btn-primary" href="tel:+96560090158" onclick="return gtag_report_conversion('tel:+96560090158');">Call 60090158</a>
-        <a class="btn btn-secondary" href="https://wa.me/96560090158" target="_blank" rel="noopener">Chat on WhatsApp</a>
+        <a
+          class="btn btn-whatsapp"
+          href="https://wa.me/96560090158?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%20%D9%86%D9%82%D9%84%20%D8%A7%D9%84%D8%B9%D9%81%D8%B4%20%D9%88%D8%A7%D9%84%D9%81%D9%83%20%D9%88%D8%A7%D9%84%D8%AA%D8%B1%D9%83%D9%8A%D8%A8%20%D9%85%D8%B9%20%D8%A7%D9%84%D8%A3%D9%86%D8%A7%D9%85%D9%84%20%D8%A7%D9%84%D8%B0%D9%87%D8%A8%D9%8A%D8%A9."
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Chat with Golden Fingers on WhatsApp"
+          onclick="trackWhatsAppClick();"
+        >
+          <span aria-hidden="true">💬</span>
+          <span>Chat on WhatsApp</span>
+        </a>
       </div>
     </section>
   </main>
