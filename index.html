@@ -10,6 +10,22 @@
   </script>
   <!-- End Google Tag Manager -->
 
+  <!-- Event snippet for Click to call golden fingers conversion page -->
+  <script>
+    function gtag_report_conversion(url) {
+      var callback = function () {
+        if (typeof(url) != 'undefined') {
+          window.location = url;
+        }
+      };
+      gtag('event', 'conversion', {
+          'send_to': 'AW-18631809436/kx-tC0fY_c0dEJyzq7RF',
+          'event_callback': callback
+      });
+      return false;
+    }
+  </script>
+
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Golden Fingers (الأنامل الذهبية) — Abu Ali (أبو علي) | Furniture Moving in Kuwait</title>
@@ -170,7 +186,7 @@
     <h1>Fast, Careful Furniture Moving &amp; Bedroom Assembly Across Kuwait</h1>
     <p>Professional dismantling, safe packing, transport, and installation by Golden Fingers (الأنامل الذهبية) with Abu Ali (أبو علي).</p>
     <div class="cta-group">
-      <a class="btn btn-primary" href="tel:+96560090158">Call Now: 60090158</a>
+      <a class="btn btn-primary" href="tel:+96560090158" onclick="return gtag_report_conversion('tel:+96560090158');">Call Now: 60090158</a>
       <a class="btn btn-secondary" href="https://wa.me/96560090158" target="_blank" rel="noopener">Message on WhatsApp</a>
     </div>
   </header>
@@ -237,7 +253,7 @@
       <h2>Ready to Schedule Your Move?</h2>
       <p>Contact Golden Fingers (الأنامل الذهبية) — Abu Ali (أبو علي) for a quick quote and same-day availability.</p>
       <div class="cta-group">
-        <a class="btn btn-primary" href="tel:+96560090158">Call 60090158</a>
+        <a class="btn btn-primary" href="tel:+96560090158" onclick="return gtag_report_conversion('tel:+96560090158');">Call 60090158</a>
         <a class="btn btn-secondary" href="https://wa.me/96560090158" target="_blank" rel="noopener">Chat on WhatsApp</a>
       </div>
     </section>
